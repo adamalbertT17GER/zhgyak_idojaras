@@ -1,0 +1,26 @@
+
+section{
+    display: flex;
+
+    flex-direction: column;
+}
+
+table, th, td{
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+th,td{
+    padding: 5px;
+}
+
+.varosadatok{
+    background-color: lightgreen;
+}
+
+h3 {
+    font-weight: normal;
+}
+
+h2 {
+    margin-top: 0;
+}
